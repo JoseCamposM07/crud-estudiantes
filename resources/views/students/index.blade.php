@@ -21,7 +21,7 @@
                     <td>{{ $student->semester }}</td>
                     <td>{{ $student->career->name }}</td>
                     <td>
-                        <a href="{{ route("students.editForm", $student->id) }}">
+                        <a href="{{ route("students.updateForm", $student->id) }}">
                             Cambio
                         </a>
 

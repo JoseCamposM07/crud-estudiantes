@@ -15,4 +15,6 @@ Route::get("/students/createForm", [StudentController::class, "createForm"])->na
 
 Route::post("/students/create", [StudentController::class, "create"])->name("students.create");
 
-Route::get("/students/{id}/editForm", [StudentController::class, "editForm"])->name("students.editForm");
+Route::get("/students/{id}/updateForm", [StudentController::class, "updateForm"])->name("students.updateForm");
+
+Route::put("/students/{id}/update", [StudentController::class, "update"])->name("students.update");

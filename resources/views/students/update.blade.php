@@ -2,8 +2,9 @@
 @section('content')
     <h2>Cambio a Estudiante</h2>
     
-    <form action="#" method="POST">
+    <form action="{{ route("students.update", $student->id) }}" method="POST">
         @csrf
+        @method("PUT")
         <label for="name">Nombre del alumno</label>
         <input type="text" name="name" id="name" value="{{ $student->name }}">
 
@@ -24,7 +25,7 @@
         </select>
 
         <button type="submit">
-            Guardar Estudiante
+            Guardar Cambios
         </button>
     </form>
 @endsection
