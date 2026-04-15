@@ -43,4 +43,13 @@ class StudentController extends Controller
 
         return redirect()->route("students");
     }
+
+    public function editForm($id)
+    {
+        $title = "Cambio a Estudiante";
+        $student = Student::findOrFail($id);
+        $careers = Career::all();
+
+        return view("students.update", compact("title", "student", "careers"));
+    }
 }

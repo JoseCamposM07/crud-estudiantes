@@ -10,6 +10,7 @@
                 <th>Correo</th>
                 <th>Semestre</th>
                 <th>Carrera</th>
+                <th>Opciones</th>
             </tr>
         </thead>
         <tbody>
@@ -19,6 +20,15 @@
                     <td>{{ $student->email }}</td>
                     <td>{{ $student->semester }}</td>
                     <td>{{ $student->career->name }}</td>
+                    <td>
+                        <a href="{{ route("students.editForm", $student->id) }}">
+                            Cambio
+                        </a>
+
+                        <a href="#">
+                            Baja
+                        </a>
+                    </td>
                 </tr>
             @endforeach
         </tbody>
