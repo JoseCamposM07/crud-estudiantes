@@ -43,4 +43,21 @@ class CareerController extends Controller
         $career = Career::findOrFail($id);
         return view("careers.update", compact("title", "career"));
     }
+
+    public function update(Request $request, $id)
+    {
+        $request->validate(
+            [
+                "name" => "required"
+            ]
+        );
+
+        $career = Career::findOrFail($id);
+        $career->name = $request->name;
+        $career->description = $request->description;
+
+        $career->save();
+
+        return redirect()->route("careers");
+    }
 }

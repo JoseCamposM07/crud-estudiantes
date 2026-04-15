@@ -2,8 +2,9 @@
 @section('content')
     <h1>Cambio a Carrera</h1>
 
-    <form action="#" method="POST">
+    <form action="{{ route("careers.update", $career->id) }}" method="POST">
         @csrf
+        @method("PUT")
         <label for="name">Nombre de la Carrera</label>
         <input type="text" name="name" id="name" value="{{ $career->name }}">
 
@@ -11,7 +12,7 @@
         <textarea name="description" id="description">{{ $career->description }}</textarea>
 
         <button type="submit">
-            Guardar Carrera
+            Guardar Cambios
         </button>
     </form>
 @endsection
