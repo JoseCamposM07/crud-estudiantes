@@ -10,3 +10,5 @@ Route::get("/", [IndexController::class, "index"])->name("home");
 // Rutas de Estudiantes
 // ====================
 Route::get("/students", [StudentController::class, "index"])->name("students");
+
+Route::get("/students/createForm", [StudentController::class, "createForm"])->name("students.createForm");

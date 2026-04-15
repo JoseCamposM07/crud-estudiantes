@@ -11,4 +11,10 @@ class StudentController extends Controller
         $title = "Estudiantes";
         return view("students.index", compact("title"));
     }
+
+    public function createForm()
+    {
+        $title = "Alta de Estudiante";
+        return view("students.create", compact("title"));
+    }
 }
