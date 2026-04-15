@@ -10,5 +10,23 @@
                 <th>Opciones</th>
             </tr>
         </thead>
+
+        <tbody>
+            @foreach ($careers as $career)
+                <tr>
+                    <td>{{ $career->name }}</td>
+                    <td>{{ $career->description }}</td>
+                    <td>
+                        <a href="#">
+                            <button>Baja</button>
+                        </a>
+
+                        <a href="#">
+                            <button>Cambio</button>
+                        </a>
+                    </td>
+                </tr>
+            @endforeach
+        </tbody>
     </table>
 @endsection
