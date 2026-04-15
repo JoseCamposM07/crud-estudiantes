@@ -7,7 +7,7 @@
     <title>{{ $title }}</title>
 </head>
 <body>
-    <main class="flex flex-col justify-center items-center">
+    <main class="flex flex-col justify-center items-center pt-4">
         @yield('content')
     </main>
 </body>
