@@ -22,12 +22,14 @@
                     <td>{{ $student->career->name }}</td>
                     <td>
                         <a href="{{ route("students.updateForm", $student->id) }}">
-                            Cambio
+                            <button>Cambio</button>
                         </a>
 
-                        <a href="#">
-                            Baja
-                        </a>
+                        <form action="{{ route("students.delete", $student->id) }}" method="POST">
+                            @csrf
+                            @method("DELETE")
+                            <button type="submit">Baja</button>
+                        </form>
                     </td>
                 </tr>
             @endforeach

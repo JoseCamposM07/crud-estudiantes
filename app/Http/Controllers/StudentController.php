@@ -74,4 +74,12 @@ class StudentController extends Controller
 
         return redirect()->route("students");
     }
+
+    public function delete($id)
+    {
+        $student = Student::findOrFail($id);
+        $student->delete();
+
+        return redirect()->back();
+    }
 }

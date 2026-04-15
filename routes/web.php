@@ -18,3 +18,5 @@ Route::post("/students/create", [StudentController::class, "create"])->name("stu
 Route::get("/students/{id}/updateForm", [StudentController::class, "updateForm"])->name("students.updateForm");
 
 Route::put("/students/{id}/update", [StudentController::class, "update"])->name("students.update");
+
+Route::delete("/students/{id}/delete", [StudentController::class, "delete"])->name("students.delete");
