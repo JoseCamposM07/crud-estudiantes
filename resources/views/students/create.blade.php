@@ -13,6 +13,16 @@
         <label for="semester">Semestre del alumno</label>
         <input type="number" name="semester" id="semester">
 
+        <label for="career">Carrera del alumno</label>
+        <select name="career" id="career">
+            <option value="">Seleccione una carrera</option>
+            @foreach ($careers as $career)
+                <option value="{{ $career->id }}">
+                    {{ $career->name }}
+                </option>
+            @endforeach
+        </select>
+
         <button type="submit">
             Guardar Estudiante
         </button>
