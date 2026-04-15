@@ -12,3 +12,5 @@ Route::get("/", [IndexController::class, "index"])->name("home");
 Route::get("/students", [StudentController::class, "index"])->name("students");
 
 Route::get("/students/createForm", [StudentController::class, "createForm"])->name("students.createForm");
+
+Route::post("/students/create", [StudentController::class, "create"])->name("students.create");
