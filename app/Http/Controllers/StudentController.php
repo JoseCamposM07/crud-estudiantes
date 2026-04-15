@@ -6,5 +6,9 @@ use Illuminate\Http\Request;
 
 class StudentController extends Controller
 {
-    //
+    public function index()
+    {
+        $title = "Estudiantes";
+        return view("students.index", compact("title"));
+    }
 }
