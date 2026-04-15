@@ -5,7 +5,7 @@
     <div>
         <h1>Estudiantes</h1>
         <h3>Página de acciones para los estudiantes</h3>
-        <a href="#">
+        <a href="{{ route("students") }}">
             Ir a Estudiantes
         </a>
     </div>
