@@ -29,3 +29,5 @@ Route::delete("/students/{id}/delete", [StudentController::class, "delete"])->na
 // =================
 
 Route::get("/careers", [CareerController::class, "index"])->name("careers");
+
+Route::get("/careers/createForm", [CareerController::class, "createForm"])->name("careers.createForm");

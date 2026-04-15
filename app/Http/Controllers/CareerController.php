@@ -13,4 +13,10 @@ class CareerController extends Controller
         $careers = Career::all();
         return view("careers.index", compact("title", "careers"));
     }
+
+    public function createForm()
+    {
+        $title = "Alta de Carrera";
+        return view("careers.create", compact("title"));
+    }
 }

@@ -1,6 +1,7 @@
 @extends('layouts.layout')
 @section('content')
     <h1>Carreras</h1>
+    <a href="{{ route("careers.createForm") }}">Alta de Carrera</a>
 
     <table>
         <thead>
