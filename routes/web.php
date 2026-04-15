@@ -36,4 +36,6 @@ Route::post("/careers/create", [CareerController::class, "create"])->name("caree
 
 Route::get("/careers/{id}/updateForm", [CareerController::class, "updateForm"])->name("careers.updateForm");
 
-Route::put("/students/{id}/update", [CareerController::class, "update"])->name("careers.update");
+Route::put("/careers/{id}/update", [CareerController::class, "update"])->name("careers.update");
+
+Route::delete("/careers/{id}/delete", [CareerController::class, "delete"])->name("careers.delete");

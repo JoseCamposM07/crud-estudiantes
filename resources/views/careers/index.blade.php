@@ -18,9 +18,11 @@
                     <td>{{ $career->name }}</td>
                     <td>{{ $career->description }}</td>
                     <td>
-                        <a href="#">
-                            <button>Baja</button>
-                        </a>
+                        <form action="{{ route("careers.delete", $career->id) }}" method="POST">
+                            @csrf
+                            @method("DELETE")
+                            <button type="submit">Baja</button>
+                        </form>
 
                         <a href="{{ route("careers.updateForm", $career->id) }}">
                             <button>Cambio</button>

@@ -60,4 +60,12 @@ class CareerController extends Controller
 
         return redirect()->route("careers");
     }
+
+    public function delete($id)
+    {
+        $career = Career::findOrFail($id);
+        $career->delete();
+
+        return redirect()->back();
+    }
 }
