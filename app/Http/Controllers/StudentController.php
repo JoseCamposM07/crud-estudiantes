@@ -10,7 +10,8 @@ class StudentController extends Controller
     public function index()
     {
         $title = "Estudiantes";
-        return view("students.index", compact("title"));
+        $students = Student::with("Career")->get();
+        return view("students.index", compact("title", "students"));
     }
 
     public function createForm()

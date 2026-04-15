@@ -13,7 +13,14 @@
             </tr>
         </thead>
         <tbody>
-            
+            @foreach ($students as $student)
+                <tr>
+                    <td>{{ $student->name }}</td>
+                    <td>{{ $student->email }}</td>
+                    <td>{{ $student->semester }}</td>
+                    <td>{{ $student->career->name }}</td>
+                </tr>
+            @endforeach
         </tbody>
     </table>
 @endsection
