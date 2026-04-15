@@ -2,7 +2,8 @@
 @section('content')
     <h1>Alta de Carrera</h1>
 
-    <form action="#">
+    <form action="{{ route("careers.create") }}" method="POST">
+        @csrf
         <label for="name">Nombre de la Carrera</label>
         <input type="text" name="name" id="name">
 

@@ -19,4 +19,21 @@ class CareerController extends Controller
         $title = "Alta de Carrera";
         return view("careers.create", compact("title"));
     }
+
+    public function create(Request $request)
+    {
+        $request->validate(
+            [
+                "name" => "required"
+            ]
+        );
+
+        $career = new Career();
+        $career->name = $request->name;
+        $career->description = $request->description;
+
+        $career->save();
+
+        return redirect()->route("careers");
+    }
 }
