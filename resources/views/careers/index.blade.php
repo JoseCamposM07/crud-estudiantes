@@ -22,7 +22,7 @@
                             <button>Baja</button>
                         </a>
 
-                        <a href="#">
+                        <a href="{{ route("careers.updateForm", $career->id) }}">
                             <button>Cambio</button>
                         </a>
                     </td>

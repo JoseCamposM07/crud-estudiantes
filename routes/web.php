@@ -33,3 +33,5 @@ Route::get("/careers", [CareerController::class, "index"])->name("careers");
 Route::get("/careers/createForm", [CareerController::class, "createForm"])->name("careers.createForm");
 
 Route::post("/careers/create", [CareerController::class, "create"])->name("careers.create");
+
+Route::get("/careers/{id}/updateForm", [CareerController::class, "updateForm"])->name("careers.updateForm");

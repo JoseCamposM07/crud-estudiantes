@@ -36,4 +36,11 @@ class CareerController extends Controller
 
         return redirect()->route("careers");
     }
+
+    public function updateForm($id)
+    {
+        $title = "Cambio a Carrera";
+        $career = Career::findOrFail($id);
+        return view("careers.update", compact("title", "career"));
+    }
 }
