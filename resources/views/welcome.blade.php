@@ -13,7 +13,7 @@
     <div>
         <h1>Carreras</h1>
         <h3>Página de acciones para las carreras</h3>
-        <a href="#">
+        <a href="{{ route("careers") }}">
             Ir a Carreras
         </a>
     </div>

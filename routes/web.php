@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\CareerController;
 use App\Http\Controllers\IndexController;
 use App\Http\Controllers\StudentController;
 use Illuminate\Support\Facades\Route;
@@ -20,3 +21,11 @@ Route::get("/students/{id}/updateForm", [StudentController::class, "updateForm"]
 Route::put("/students/{id}/update", [StudentController::class, "update"])->name("students.update");
 
 Route::delete("/students/{id}/delete", [StudentController::class, "delete"])->name("students.delete");
+
+
+
+// =================
+// Rutas de Carreras
+// =================
+
+Route::get("/careers", [CareerController::class, "index"])->name("careers");
