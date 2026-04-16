@@ -19,9 +19,7 @@
         <label for="description" class="text-md font-bold text-green-900">
             Descripción de la Carrera
         </label>
-        <textarea name="description" id="description" cols="5" class="h-40 resize-none border-2 border-green-900 rounded-lg p-1 mb-3">
-            {{ $career->description }}
-        </textarea>
+        <textarea name="description" id="description" cols="5" class="h-40 resize-none border-2 border-green-900 rounded-lg p-1 mb-3">{{$career->description}}</textarea>
 
         <button type="submit" class="border-2 border-green-900 bg-green-200 rounded-lg text-green-900 font-bold p-2 hover:cursor-pointer">
             Guardar Cambios
