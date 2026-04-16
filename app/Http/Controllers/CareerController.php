@@ -25,6 +25,9 @@ class CareerController extends Controller
         $request->validate(
             [
                 "name" => "required"
+            ],
+            [
+                "name.required" => "El nombre de la carrera es obligatorio."
             ]
         );
 
@@ -34,7 +37,7 @@ class CareerController extends Controller
 
         $career->save();
 
-        return redirect()->route("careers");
+        return redirect()->route("careers")->with("success", "Alta de carrera exitosa");
     }
 
     public function updateForm($id)
