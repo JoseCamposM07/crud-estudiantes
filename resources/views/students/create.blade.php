@@ -1,20 +1,28 @@
 @extends('layouts.layout')
 @section('content')
-    <h2>Alta de Estudiante</h2>
+    <h2 class="text-5xl mb-5 font-semibold text-blue-900">Alta de Estudiante</h2>
     
-    <form action="{{ route("students.create") }}" method="POST">
+    <form action="{{ route("students.create") }}" method="POST" class="flex flex-col w-125 border-2 border-blue-900 rounded-xl p-4 gap-2">
         @csrf
-        <label for="name">Nombre del alumno</label>
-        <input type="text" name="name" id="name">
+        <label for="name" class="text-md font-bold text-blue-900">
+            Nombre del alumno <span class="text-red-500">*</span>
+        </label>
+        <input type="text" name="name" id="name" class="border-2 border-blue-900 rounded-lg p-1 mb-3">
 
-        <label for="email">Correo del alumno</label>
-        <input type="email" name="email" id="email">
+        <label for="email" class="text-md font-bold text-blue-900">
+            Correo del alumno <span class="text-red-500">*</span>
+        </label>
+        <input type="email" name="email" id="email" class="border-2 border-blue-900 rounded-lg p-1 mb-3">
 
-        <label for="semester">Semestre del alumno</label>
-        <input type="number" name="semester" id="semester">
+        <label for="semester" class="text-md font-bold text-blue-900">
+            Semestre del alumno <span class="text-red-500">*</span>
+        </label>
+        <input type="number" name="semester" id="semester" class="border-2 border-blue-900 rounded-lg p-1 mb-3">
 
-        <label for="career">Carrera del alumno</label>
-        <select name="career" id="career">
+        <label for="career" class="text-md font-bold text-blue-900">
+            Carrera del alumno <span class="text-red-500">*</span>
+        </label>
+        <select name="career" id="career" class="border-2 border-blue-900 rounded-lg p-1 mb-3">
             <option value="">Seleccione una carrera</option>
             @foreach ($careers as $career)
                 <option value="{{ $career->id }}">
@@ -23,7 +31,7 @@
             @endforeach
         </select>
 
-        <button type="submit">
+        <button type="submit" class="border-2 border-blue-900 bg-blue-200 rounded-lg text-blue-900 font-bold p-2 hover:cursor-pointer">
             Guardar Estudiante
         </button>
     </form>

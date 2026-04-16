@@ -41,7 +41,7 @@ class StudentController extends Controller
 
         $student->save();
 
-        return redirect()->route("students");
+        return redirect()->route("students")->with("success","Alta de estudiante correcta");
     }
 
     public function updateForm($id)

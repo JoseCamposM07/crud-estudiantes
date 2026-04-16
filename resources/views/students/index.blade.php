@@ -7,6 +7,12 @@
         </a>
     </div>
 
+    @if (session('success'))
+        <div class="bg-green-700 p-2 text-white font-semibold mb-3">
+            {{ session('success') }}
+        </div>
+    @endif
+
     <table class="border-2 border-blue-900">
         <thead>
             <tr class="border-b-2 border-dashed border-b-blue-900">
