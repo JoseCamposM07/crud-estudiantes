@@ -66,6 +66,6 @@ class CareerController extends Controller
         $career = Career::findOrFail($id);
         $career->delete();
 
-        return redirect()->back();
+        return redirect()->back()->with("success", "Baja de carrera exitosa");
     }
 }

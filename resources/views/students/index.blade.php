@@ -43,12 +43,6 @@
                     <td class="pl-2 border-r-2 border-r-blue-900">{{ $student->semester }}° semestre</td>
                     <td class="pl-2 border-r-2 border-r-blue-900">{{ $student->career->name }}</td>
                     <td class="flex flex-col justify-center items-center py-2">
-                        <a href="{{ route("students.updateForm", $student->id) }}">
-                            <button class="bg-blue-200 border-blue-900 border-2 rounded-lg p-1 text-blue-900 font-semibold hover:cursor-pointer">
-                                Cambio
-                            </button>
-                        </a>
-
                         <form action="{{ route("students.delete", $student->id) }}" method="POST" id="delete-student-{{ $student->id }}">
                             @csrf
                             @method("DELETE")
@@ -56,6 +50,12 @@
                                 Baja
                             </button>
                         </form>
+
+                        <a href="{{ route("students.updateForm", $student->id) }}">
+                            <button class="bg-blue-200 border-blue-900 border-2 rounded-lg p-1 text-blue-900 font-semibold hover:cursor-pointer">
+                                Cambio
+                            </button>
+                        </a>
                     </td>
                 </tr>
             @endforeach
@@ -65,11 +65,11 @@
     <script>
         function confirmDelete(id){
             Swal.fire({
-                title: "Eliminar estudiante",
-                text: "Desea eliminar al estudiante?",
+                title: "Baja estudiante",
+                text: "Desea dar de baja al estudiante?",
                 icon: "warning",
                 showCancelButton: true,
-                confirmButtonText: "Eliminar",
+                confirmButtonText: "Dar de baja",
                 confirmButtonColor: "#3085D6",
                 cancelButtonText: "Cancelar",
                 cancelButtonColor: "#D33"
