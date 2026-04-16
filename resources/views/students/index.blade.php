@@ -1,34 +1,54 @@
 @extends('layouts.layout')
 @section('content')
-    <h1>Estudiantes</h1>
-    <a href="{{ route("students.createForm") }}">Alta de Estudiante</a>
+    <h1 class="text-5xl mb-5 font-semibold text-blue-900">Estudiantes</h1>
+    <div class="flex w-295 justify-end mb-5">
+        <a href="{{ route("students.createForm") }}" class="border-2 rounded-lg p-2 bg-blue-600 border-blue-900 font-semibold text-blue-200">
+            Alta de Estudiante
+        </a>
+    </div>
 
-    <table>
+    <table class="border-2 border-blue-900">
         <thead>
-            <tr>
-                <th>Nombre</th>
-                <th>Correo</th>
-                <th>Semestre</th>
-                <th>Carrera</th>
-                <th>Opciones</th>
+            <tr class="border-b-2 border-dashed border-b-blue-900">
+                <th class="min-w-60 max-w-xl text-left pl-2 border-r-2 border-r-blue-900 text-lg">
+                    Nombre
+                </th>
+
+                <th class="min-w-80 max-w-xl text-left pl-2 border-r-2 border-r-blue-900 text-lg">
+                    Correo
+                </th>
+
+                <th class="min-w-35 max-w-xl text-left pl-2 border-r-2 border-r-blue-900 text-lg">
+                    Semestre
+                </th>
+                
+                <th class="min-w-90 max-w-3xl text-left pl-2 border-r-2 border-r-blue-900 text-lg">
+                    Carrera
+                </th>
+
+                <th class="min-w-30 text-left pl-2 text-lg">Opciones</th>
             </tr>
         </thead>
         <tbody>
             @foreach ($students as $student)
-                <tr>
-                    <td>{{ $student->name }}</td>
-                    <td>{{ $student->email }}</td>
-                    <td>{{ $student->semester }}</td>
-                    <td>{{ $student->career->name }}</td>
-                    <td>
+                <tr class="border-b-2 border-b-blue-900 border-dashed">
+                    <td class="pl-2 border-r-2 border-r-blue-900">{{ $student->name }}</td>
+                    <td class="pl-2 border-r-2 border-r-blue-900">{{ $student->email }}</td>
+                    <td class="pl-2 border-r-2 border-r-blue-900">{{ $student->semester }}° semestre</td>
+                    <td class="pl-2 border-r-2 border-r-blue-900">{{ $student->career->name }}</td>
+                    <td class="flex flex-col justify-center items-center py-2">
                         <a href="{{ route("students.updateForm", $student->id) }}">
-                            <button>Cambio</button>
+                            <button class="bg-blue-200 border-blue-900 border-2 rounded-lg p-1 text-blue-900 font-semibold hover:cursor-pointer">
+                                Cambio
+                            </button>
                         </a>
 
                         <form action="{{ route("students.delete", $student->id) }}" method="POST">
                             @csrf
                             @method("DELETE")
-                            <button type="submit">Baja</button>
+                            <button type="submit" class="bg-red-200 border-red-900 border-2 rounded-lg p-1 text-red-900 font-semibold hover:cursor-pointer">
+                                Baja
+                            </button>
                         </form>
                     </td>
                 </tr>
