@@ -42,8 +42,10 @@
                             </button>
                         </form>
 
-                        <a href="{{ route("careers.updateForm", $career->id) }}" class="bg-green-200 border-green-900 border-2 rounded-lg p-1 text-green-900 font-semibold hover:cursor-pointer">
-                            <button>Cambio</button>
+                        <a href="{{ route("careers.updateForm", $career->id) }}">
+                            <button class="bg-green-200 border-green-900 border-2 rounded-lg p-1 text-green-900 font-semibold hover:cursor-pointer">
+                                Cambio
+                            </button>
                         </a>
                     </td>
                 </tr>

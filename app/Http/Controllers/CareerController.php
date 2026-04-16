@@ -61,7 +61,7 @@ class CareerController extends Controller
 
         $career->save();
 
-        return redirect()->route("careers");
+        return redirect()->route("careers")->with("success", "Cambio a carrera exitoso");
     }
 
     public function delete($id)
