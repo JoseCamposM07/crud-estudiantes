@@ -102,6 +102,6 @@ class StudentController extends Controller
         $student = Student::findOrFail($id);
         $student->delete();
 
-        return redirect()->back();
+        return redirect()->back()->with("success", "Baja de estudiante exitosa");
     }
 }
