@@ -8,7 +8,7 @@
     </div>
 
     @if (session('success'))
-        <div class="bg-green-700 p-2 text-white font-semibold mb-3">
+        <div class="bg-green-700 p-2 text-white font-semibold mb-3 flex w-full justify-center">
             {{ session('success') }}
         </div>
     @endif

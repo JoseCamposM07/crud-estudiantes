@@ -28,9 +28,20 @@ class StudentController extends Controller
             [
                 "name" => "required|string|max:255",
                 "email" => "required",
-                "semester" => "required|min:1|max:12",
+                "semester" => "required|numeric|min:1|max:12",
                 "career" => "required"
             ],
+            [
+                "name.required" => "El nombre del estudiante es obligatorio.",
+                "name.string" => "El nombre del estudiante debe ser texto",
+                "name.max" => "El nombre del estudiante debe tener 255 carácteres como máximo",
+                "email.required" => "El correo del estudiante es obligatorio",
+                "semester.required" => "El semestre del estudiante es obligatorio",
+                "semester.numeric" => "El semestre del estudiante debe ser un número",
+                "semester.min" => "El semestre mínimo del estudiante debe ser 1",
+                "semester.max" => "El semestre máximo del estudiante debe ser 12",
+                "career.required" => "La carrera del estudiante es obligatoria"
+            ]
         );
 
         $student = new Student();
@@ -59,9 +70,20 @@ class StudentController extends Controller
             [
                 "name" => "required|string|max:255",
                 "email" => "required",
-                "semester" => "required|min:1|max:12",
+                "semester" => "required|numeric|min:1|max:12",
                 "career" => "required"
             ],
+            [
+                "name.required" => "El nombre del estudiante es obligatorio.",
+                "name.string" => "El nombre del estudiante debe ser texto",
+                "name.max" => "El nombre del estudiante debe tener 255 carácteres como máximo",
+                "email.required" => "El correo del estudiante es obligatorio",
+                "semester.required" => "El semestre del estudiante es obligatorio",
+                "semester.numeric" => "El semestre del estudiante debe ser un número",
+                "semester.min" => "El semestre mínimo del estudiante debe ser 1",
+                "semester.max" => "El semestre máximo del estudiante debe ser 12",
+                "career.required" => "La carrera del estudiante es obligatoria"
+            ]
         );
 
         $student = Student::findOrFail($id);
@@ -72,7 +94,7 @@ class StudentController extends Controller
 
         $student->save();
 
-        return redirect()->route("students");
+        return redirect()->route("students")->with("success", "Cambio a estudiante exitoso");
     }
 
     public function delete($id)
