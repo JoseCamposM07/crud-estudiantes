@@ -1,58 +1,55 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Proyecto: CRUD Estudiantes
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Este proyecto consiste en el desarrollo de un sistema **CRUD (Create, Read, Update, Delete)** utilizando **Laravel**.
+El objetivo es aplicar los conocimientos sobre **Manejo de páginas web con rutas**, **Acciones a la base de datos con Elloquent** y **Diseño de sitios web con funcionalidad** para construir un portal web moderno y funcional.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 📖 Descripción general
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### 🔗 Enlaces del proyecto
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- **Repositorio en GitHub:** [URL de tu repositorio](https://github.com/JoseCamposM07/crud-estudiantes)
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 🧠 Proceso de desarrollo
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 🛠️ Tecnologías utilizadas
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+- PHP 8.3
+- Tailwind CSS
+- HTML5 semántico
+- Interacciones con JavaScript (para ventanas emergentes)
 
-## Agentic Development
+---
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+### 💡 Lo que aprendí
 
-```bash
-composer require laravel/boost --dev
+Gracias a este proyecto, he puesto en práctica todos mis conocimientos para desarrollar un sistema web que permite realizar las acciones básicas a una base de datos utilizando PHP.
+He aprendido a como implementar código PHP en una página con HTML para utilizar datos consultados de la base de datos y a su vez utilizar un formulario para enviar datos mediante el uso de un controlador para guardar o actualizar ciertos registros.
+Además, he aprendido a configurar las rutas que llevan a cada acción que se realiza dentro de cada controlador, de manera que en las páginas web se llamen a dichas rutas para redirigir a otra página web o para realizar ciertas acciones programadas.
 
-php artisan boost:install
-```
+---
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+### 🚀 Áreas de mejora
 
-## Contributing
+- Planificación de rutas a cada controlador.
+- Implementación de rutas y código PHP en páginas web.
+- NO BORRAR LAS MIGRACIONES QUE VIENEN POR DEFECTO AL CREAR EL PROYECTO.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+---
 
-## Code of Conduct
+### 👩‍💻 Autor
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+- **Nombre completo:** José Angel Campos Mireles
+- **Carrera:** 23151200
+- **Grupo:** Programación Web TC1
+- **Correo institucional:** 23151200@aguascalientes.tecnm.mx
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### ✨ Reflexión final
 
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+El desarrollo de este proyecto fue una experiencia interesante, ya que esta es mi primera vez utilizando PHP y Composer en forma, por lo que requirió experimentación constante de funciones en controladores, rutas y código PHP en las páginas web.
+Y ya me ha quedado claro que el proyecto necesita de las migraciones de la base de datos que se crean por defecto (a menos que tenga una configuración para ello).
