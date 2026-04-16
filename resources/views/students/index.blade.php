@@ -43,10 +43,10 @@
                             </button>
                         </a>
 
-                        <form action="{{ route("students.delete", $student->id) }}" method="POST">
+                        <form action="{{ route("students.delete", $student->id) }}" method="POST" id="delete-student-{{ $student->id }}">
                             @csrf
                             @method("DELETE")
-                            <button type="submit" class="bg-red-200 border-red-900 border-2 rounded-lg p-1 text-red-900 font-semibold hover:cursor-pointer">
+                            <button type="button" class="bg-red-200 border-red-900 border-2 rounded-lg p-1 text-red-900 font-semibold hover:cursor-pointer" onclick="confirmDelete({{ $student->id }})">
                                 Baja
                             </button>
                         </form>
@@ -55,4 +55,23 @@
             @endforeach
         </tbody>
     </table>
+
+    <script>
+        function confirmDelete(id){
+            Swal.fire({
+                title: "Eliminar estudiante",
+                text: "Desea eliminar al estudiante?",
+                icon: "warning",
+                showCancelButton: true,
+                confirmButtonText: "Eliminar",
+                confirmButtonColor: "#3085D6",
+                cancelButtonText: "Cancelar",
+                cancelButtonColor: "#D33"
+            }).then((result) => {
+                if(result.isConfirmed){
+                    document.getElementById("delete-student-"+id).submit();
+                }
+            })
+        }
+    </script>
 @endsection
